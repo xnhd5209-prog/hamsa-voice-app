@@ -1,0 +1,10 @@
+.gradle/
+local.properties
+app/build/
+build/
+*.iml
+.idea/
+captures/
+.cxx/
+*.apk
+!hamsa-v1.0.0.apk
